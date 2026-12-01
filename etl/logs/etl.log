@@ -1,0 +1,26 @@
+2026-08-04 12:54:49,415 | INFO | Starting Data Cleaning Pipeline
+2026-08-04 12:54:49,417 | INFO | Loading raw.customers
+2026-08-04 12:54:49,643 | INFO | 0 rows loaded from raw.customers
+2026-08-04 12:54:49,643 | INFO | Cleaning customers table
+2026-08-04 12:54:49,660 | INFO | Duplicates Removed: 0
+2026-08-04 12:54:49,661 | INFO | Missing Values:
+customer_id           0
+customer_unique_id    0
+customer_city         0
+customer_state        0
+dtype: int64
+2026-08-04 12:54:49,666 | INFO | Saved cleaned file: customers_clean.csv
+2026-08-04 12:54:49,667 | INFO | Customer cleaning completed
+2026-08-04 12:56:19,415 | INFO | Starting Data Cleaning Pipeline
+2026-08-04 12:56:19,415 | INFO | Loading raw.customers
+2026-08-04 12:56:19,528 | INFO | 0 rows loaded from raw.customers
+2026-08-04 12:56:19,530 | INFO | Cleaning customers table
+2026-08-04 12:56:19,537 | INFO | Duplicates Removed: 0
+2026-08-04 12:56:19,539 | INFO | Missing Values:
+customer_id           0
+customer_unique_id    0
+customer_city         0
+customer_state        0
+dtype: int64
+2026-08-04 12:56:19,543 | INFO | Saved cleaned file: customers_clean.csv
+2026-08-04 12:56:19,543 | INFO | Customer cleaning completed
